@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">YouTube Rivankhand</string>
+    <string name="brand_title">YOUTUBE RIVANKHAND</string>
+    <string name="brand_subtitle">SHINOBI RESEARCH SYSTEM</string>
+    <string name="brand_powered">POWERED BY YOUTUBE DATA API V3</string>
+    <string name="whatsapp_display">083196981791</string>
+    <string name="whatsapp_international">6283196981791</string>
+    <string name="enter_button">ENTER</string>
+    <string name="cd_app_logo">YouTube Rivankhand Shinobi Emblem</string>
+    <string name="cd_menu_button">Open Navigation Menu</string>
+    <string name="cd_whatsapp_button">Open WhatsApp Official Contact</string>
+    <string name="cd_sound_toggle">Toggle Ninja Sound Effects</string>
+    <string name="cd_background_art">Shinobi dynamic background artwork</string>
+    <string name="cd_video_thumbnail">YouTube video thumbnail</string>
+    <string name="cd_channel_avatar">YouTube channel profile photo</string>
+    <string name="api_missing_hint">Add your YouTube Data API v3 key in Settings or AI Studio Secrets (YOUTUBE_API_KEY) to unlock live YouTube research.</string>
+    <string name="computed_indicator_note">Indicators below are computed directly from live YouTube Data API v3 results (not official YouTube search volume).</string>
+</resources>
